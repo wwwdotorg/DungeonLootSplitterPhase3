@@ -1,0 +1,141 @@
+/* Basic page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+.hidden{
+    display: none !important;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color:rgb(192, 245, 245);
+    background-blend-mode: multiply;
+}
+
+
+h1, h2 {
+    text-align: center;
+}
+
+.child {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding: 20px;
+    background-color: bisque;
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 20px;
+    margin-bottom: 15px;
+}
+
+
+button, input[type="text"], input[type="number"]{
+    min-width: 150px;
+    min-height: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+button{
+    background-color: rgb(190, 110, 224);
+    border-color: transparent;
+}
+#output1 {
+    color:crimson
+}
+#results{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent;
+    min-width: 200px;
+}
+#results{
+    width: 100%;
+}
+.loot-table{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr auto;
+    align-items: center;
+    width: 100%;
+    text-align: left;
+}
+.loot-header,
+.loot-cell{
+    padding: 8px;
+    overflow-wrap: anywhere;
+}
+.loot-header{
+    font-weight: bold;
+    border-bottom: 2px solid currentColor;
+}
+#lootRows{
+    grid-column: 1 / -1;
+}
+.loot-row{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr auto;
+    grid-column: 1 / -1;
+    align-items: center;
+    border-bottom: 1px solid currentColor;
+}
+.loot-row button{
+    min-width: 0;
+    min-height: 32px;
+    margin: 0;
+    padding: 4px 8px;
+}
+.total-row{
+    margin-top: 12px;
+    text-align: right;
+    font-weight: bold;
+}
+#output5{
+    width: 100%;
+    text-align: center;
+}
+.split-summary{
+    font-size: 0.9rem;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+#resultTable{
+    min-height: 500px;
+    align-items: center;
+}
+h2{
+    font-weight: 200;
+}
+#logic {
+    margin: 30px;
+    margin-top: 0px;
+}
+
+@media (min-width: 768px){
+    .container{
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        max-width: 860px;
+        margin: 20px auto 15px;
+    }
+
+    .child{
+        margin: 0;
+    }
+
+    #logic{
+        max-width: 860px;
+        margin: 0 auto;
+    }
+}
+
